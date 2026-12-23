@@ -19,7 +19,7 @@ for value in arr:
 # Print only the even numbers from the array
 arr = [5, 2, 9, 1, 7]
 for value in arr:
-    if (value % 2 == 0): # gets only the even values
+    if (value % 2 == 0): # gets only the even values from the array
         print(value) # 2
 
 # ====================== AI PROMPT ======================
